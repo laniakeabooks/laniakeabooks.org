@@ -16,7 +16,6 @@ feed_filenames = ["rss.xml"]
 
 [markdown]
 external_links_target_blank = true
-highlight_code = false
 
 [extra]
 # Put all your custom variables here
