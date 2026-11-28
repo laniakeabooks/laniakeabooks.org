@@ -7,7 +7,7 @@
 
         <title>{% block title %}Laniakea Books — Public Domain Publishing House{% endblock title %}</title>
 
-        <link rel="stylesheet" href="/general.css">
+        {% include "partial_general_styles.html" %}
         <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ get_url(path="rss.xml", trailing_slash=false) }}">
 
         {% block extra_head %}

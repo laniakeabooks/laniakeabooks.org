@@ -1,0 +1,193 @@
+<style>
+    /* reset */
+    html {
+        /* prevent adjustments of font size after orientation changes in iOS */
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        /* remove margin in all browsers */
+        margin: 0;
+    }
+
+    /* prevent sub and sup from affecting the line height in all browsers */
+    sub,
+    sup {
+        font-size: 75%;
+        line-height: 0;
+        position: relative;
+        vertical-align: baseline;
+    }
+
+    sub {
+        bottom: -0.25em;
+    }
+
+    sup {
+        top: -0.5em;
+    }
+
+    :-moz-focusring {
+        /* keep a visible keyboard focus indicator in Firefox */
+        outline: 1px dotted ButtonText;
+    }
+
+    /* root */
+    :root {
+        --gray-200: #e4e4e4;
+        --gray-300: #acacac;
+        --gray-500: #7e7e7e;
+        --teal-600: #33adb6;
+
+        --content-size: 20px;
+        --lead-size: 32px;
+        --heading-size: 40px;
+        --subheading-size: 24px;
+
+        font-family: sans-serif;
+        font-weight: 400;
+        font-size: var(--content-size);
+        line-height: 1.5;
+        text-rendering: optimizeLegibility;
+    }
+    @media (max-width: 960px) {
+        :root {
+            --lead-size: 24px;
+            --content-size: 18px;
+        }
+    }
+
+    /* book base header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    @media (max-width: 600px) {
+        header {
+            flex-direction: column;
+            align-items: stretch;
+        }
+    }
+
+    .header-logo {
+        color: #fff;
+        text-decoration: none;
+        background: var(--gray-200);
+        font-weight: 300;
+        padding: 4px 32px;
+    }
+
+    .header-logo:hover {
+        text-decoration: none;
+        background: var(--teal-600);
+        color: #fff;
+        transition: all 0.1s;
+    }
+
+    .header-title {
+        color: var(--gray-500);
+    }
+    @media (max-width: 600px) {
+        .header-title {
+            text-align: center;
+            margin-top: 64px;
+            font-size: var(--lead-size);
+        }
+    }
+
+    .header-title a {
+        color: inherit;
+    }
+
+    .header-right {
+        color: var(--gray-200);
+        text-transform: uppercase;
+        text-decoration: none;
+        font-weight: 300;
+        padding: 4px 16px;
+    }
+    @media (max-width: 600px) {
+        .header-right {
+            text-align: center;
+            margin-top: 64px;
+        }
+    }
+
+    /* book base */
+    h1 {
+        font-weight: 400;
+        font-size: var(--heading-size);
+    }
+
+    h2 {
+        font-weight: 400;
+        font-size: var(--lead-size);
+        margin-top: 80px;
+        margin-bottom: 32px;
+    }
+
+    h3 {
+        font-size: var(--subheading-size);
+    }
+
+    a {
+        color: var(--teal-600);
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    blockquote {
+        color: var(--gray-500);
+    }
+
+    /* book page */
+    main {
+        max-width: 600px;
+        margin: 100px auto;
+    }
+    @media (max-width: 960px) {
+        main {
+            padding: 0 8px;
+            margin: 32px auto;
+        }
+    }
+
+    main h1 {
+        color: var(--gray-500);
+        margin-bottom: 80px;
+    }
+    @media (max-width: 960px) {
+        main h1 {
+            margin: 80px 0;
+        }
+    }
+
+    .continue {
+        text-align: center;
+        padding-top: 64px;
+        font-size: var(--subheading-size);
+    }
+
+    .footnote-definition {
+        margin-bottom: 16px;
+    }
+
+    .footnote-definition sup {
+        color: var(--gray-300);
+        z-index: -10;  /* needed to be below the header element */
+    }
+
+    .footnote-definition p {
+        display: inline;
+        color: var(--gray-300);
+        font-size: 16px;
+    }
+
+    .footnote-definition a {
+        color: inherit;
+    }
+</style>
