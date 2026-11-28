@@ -5,9 +5,18 @@ template = "book-page.html"
 
 [extra]
 author = "Theodore Keloglou"
+first_page = "part-1/"
+isbn = "978-1-7394500-0-7"
+pages = 72
+dimensions = "132 × 197 mm"
+language = "English"
+source = "https://github.com/laniakeabooks/book-letters-from-prison"
+price = "£8.00"
+paperback_url = "https://buy.stripe.com/9AQdR64KYgQ9eSk5kk"
+digital_url = "https://buy.stripe.com/7sI28oa5i57rbG8dQR"
 +++
 
-![front cover](front.png)
+## About the book
 
 Society can be prison.
 
@@ -22,20 +31,6 @@ Can we realise what freedom is if we lack it?
 Among the main four parts, three interludes intersperse, each dedicated to the
 appreciation of a cultural artefact: an old song, a new film, and timeless
 chocolate.
-
-## Download
-
-* [epub](letters-from-prison.epub)
-* [pdf](letters-from-prison.pdf)
-
-## Details
-
-* ISBN 978-1-7394500-0-7
-* 72 pages
-* 132 × 197 mm
-* Publication date: 12 June 2023
-* Language: English
-* Sources: [github.com/laniakeabooks/book-letters-from-prison](https://github.com/laniakeabooks/book-letters-from-prison)
 
 ## Table of Contents
 
@@ -59,27 +54,3 @@ chocolate.
     * [3.4 A new startup lifecycle](/books/letters-from-prison/part-3/#a-new-startup-lifecycle)
 * [Interlude III: Everything Everywhere](/books/letters-from-prison/interlude-iii/)
 * [Part 4: On Freedom](/books/letters-from-prison/part-4/)
-
-## Read
-
-<a href="/books/letters-from-prison/part-1/" class="books-item-lead">Begin reading »</a>
-
-## Paperback
-
-[Get paperback](https://buy.stripe.com/9AQdR64KYgQ9eSk5kk) version.
-
-Cost: £8.00 (book) + £8.50 (shipping).
-
-Ships within 2 weeks from London, England.
-
-## Digital
-
-[Pay for digital](https://buy.stripe.com/7sI28oa5i57rbG8dQR) version.
-
-This book is available to [read online](part-1/) for free. We encourage you to
-read it before deciding to pay for it.
-
-Cost: £8.00 (pdf and epub digital files).
-
-Download: [pdf](letters-from-prison.pdf) /
-[epub](letters-from-prison.epub)

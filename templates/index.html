@@ -17,20 +17,14 @@
     </head>
     <body>
 
+        {% block header %}
         <header id="home">
             <a href="/" class="logo">
                 <h1>laniakea books</h1>
             </a>
-            <nav>
-                <a href="/lets-chat/">Let’s chat</a>
-                <a href="/how-it-works/">How it works</a>
-                <a href="/philosophy/">Philosophy</a>
-                <a href="/pricing/">Pricing</a>
-                <a href="/books/">Books</a>
-                <a href="/blog/">Blog</a>
-                <a href="/about/">About</a>
-            </nav>
+            {% include "partial_navigation.html" %}
         </header>
+        {% endblock header %}
 
         {% block content %}
         <section class="home-about">

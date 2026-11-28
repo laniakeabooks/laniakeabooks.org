@@ -1,20 +1,68 @@
 {% extends 'index.html' %}
 
 {% block title %}{{ page.title }} — Laniakea Books{% endblock title %}
-
 {% block metadescription %}a book of the public domain - laniakea books{% endblock metadescription %}
 
-{% block extra_head %}
-<style>
-    header {
-        position: unset;
-    }
-</style>
-{% endblock extra_head %}
+{% block header %}
+<header class="book-header">
+    <a href="/" class="logo">laniakea books</a>
+    {% include "partial_navigation.html" %}
+    <details class="book-menu">
+        <summary>Menu</summary>
+        {% include "partial_navigation.html" %}
+    </details>
+</header>
+{% endblock header %}
 
 {% block content %}
-<main class="books">
-    <h1>{{ page.title }}</h1>
-    {{ page.content|safe }}
+<main class="book-detail">
+    <div class="book-intro">
+        <img class="book-cover" src="front.png" alt="Cover of {{ page.title }}">
+        <div class="book-heading">
+            <h1>{{ page.title }}</h1>
+            <p class="byline">{{ page.extra.author }}</p>
+        </div>
+        <div class="book-intro-actions">
+            <a class="read-book" id="read" href="{{ page.extra.first_page }}" target="_blank" rel="noopener">Read online <span aria-hidden="true">→</span></a>
+            <div class="book-links" id="download">
+                <a href="{{ page.slug }}.epub" download>Download EPUB</a>
+                <a href="{{ page.slug }}.pdf" download>Download PDF</a>
+                <a href="#table-of-contents">Contents</a>
+            </div>
+        </div>
+    </div>
+    <div class="book-body">
+        <div class="book-text">{{ page.content | safe }}</div>
+        <aside aria-label="Editions and publication details">
+            <section class="edition" aria-labelledby="paperback">
+                <div class="edition-heading">
+                    <h2 id="paperback">Paperback</h2>
+                    <span>{{ page.extra.price }}</span>
+                </div>
+                <p>Ships from London. Postage is +£2 for UK orders and +£4 for international orders.</p>
+                <a class="edition-purchase" href="{{ page.extra.paperback_url }}" target="_blank" rel="noopener">Get paperback version <span aria-hidden="true">→</span></a>
+            </section>
+
+            <section class="edition" aria-labelledby="digital">
+                <div class="edition-heading">
+                    <h2 id="digital">Digital</h2>
+                    <span>{{ page.extra.price }}</span>
+                </div>
+                <div class="edition-formats">PDF and EPUB</div>
+                <p>This book is available to <a href="{{ page.extra.first_page }}">read online</a> and download for free. We encourage you to read it before deciding to pay for it.</p>
+                <a class="edition-purchase" href="{{ page.extra.digital_url }}" target="_blank" rel="noopener">Pay for digital version <span aria-hidden="true">→</span></a>
+            </section>
+
+            <h2 id="details">Publication details</h2>
+            <dl>
+                <dt>Published</dt><dd>{{ page.date | date(format="%d %B %Y") }}</dd>
+                <dt>Length</dt><dd>{{ page.extra.pages }} pages</dd>
+                <dt>Size</dt><dd>{{ page.extra.dimensions }}</dd>
+                <dt>Language</dt><dd>{{ page.extra.language }}</dd>
+                <dt>ISBN</dt><dd>{{ page.extra.isbn }}</dd>
+            </dl>
+            <a href="{{ page.extra.source }}">Book source files</a>
+        </aside>
+    </div>
 </main>
 {% endblock content %}
